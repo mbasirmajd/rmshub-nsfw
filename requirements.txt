@@ -1,0 +1,9 @@
+# CPU inference (ONNX). Pin ranges for reproducible Docker builds.
+fastapi>=0.115.0,<0.116.0
+python-multipart>=0.0.9,<1.0.0
+uvicorn[standard]>=0.30.0,<0.35.0
+opencv-python-headless>=4.9.0.80,<5.0.0
+onnxruntime>=1.17.0,<2.0.0
+# NumPy 2.4+ Linux wheels target x86-64-v2; many older VPS/VMs lack it (import-time RuntimeError).
+# Stay on the 1.26 line for broadest x86_64 compatibility (rebuild image after changing this pin).
+numpy>=1.26.4,<1.27.0

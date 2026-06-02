@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.env
+.env.*
+!.env.example
+/app/model/*.onnx
+.venv
+.venv/
+
+
+# وزن‌های ONNX حجم زیاد دارند — برای GitHub از Git LFS یا Releases استفاده کنید.
+# اگر LFS ندارید، این خط را بردارید و onnx را در release جدا منتشر کنید:
+# app/model/*.onnx
